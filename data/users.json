@@ -1,0 +1,97 @@
+[
+    {
+        "id": 1,
+        "name": "Amanda Cruz",
+        "age": 35,
+        "purchases": [
+            {
+                "id": 1,
+                "name": "Half Life 2",
+                "category": "shooting",
+                "price": 129.99
+            },
+            {
+                "id": 6,
+                "name": "Ragnarok",
+                "category": "rpg",
+                "price": 149.99
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Arnold Gon",
+        "age": 31,
+        "purchases": [
+            {
+                "id": 1,
+                "name": "Half Life 2",
+                "category": "shooting",
+                "price": 129.99
+            },
+            {
+                "id": 7,
+                "name": "Starcraft",
+                "category": "rts",
+                "price": 69.99
+            },
+            {
+                "id": 4,
+                "name": "It Takes two",
+                "category": "coop",
+                "price": 49.99
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Gaurav Mal",
+        "age": 28,
+        "purchases": [
+            {
+                "id": 8,
+                "name": "Warcraft",
+                "category": "rts",
+                "price": 39.99
+            },
+            {
+                "id": 2,
+                "name": "Elden Ring",
+                "category": "rpg",
+                "price": 199.99
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Maor Kuper",
+        "age": 22,
+        "purchases": [
+            {
+                "id": 9,
+                "name": "Overwatch",
+                "category": "competitive",
+                "price": 159.99
+            },
+            {
+                "id": 12,
+                "name": "Restaurats",
+                "category": "coop",
+                "price": 40.99
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Artemy Mat",
+        "age": 20,
+        "purchases": [
+            {
+                "id": 4,
+                "name": "Warcraft",
+                "category": "rts",
+                "price": 39.99
+            }
+        ]
+    }
+]
